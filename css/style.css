@@ -85,7 +85,7 @@ main {
 .first-section {
     width: 100%;
     min-height: 100vh;
-    background: url("/images/picture-bg.jpg");
+    background: url("../images/picture-bg.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -139,7 +139,7 @@ main {
 }
 
 .second-section__container__card-first {
-    background: url("/images/second-section.jfif");
+    background: url("../images/second-section.jfif");
     background-size: cover;
     background-position: 55% center;
     background-repeat: no-repeat;
@@ -209,7 +209,7 @@ main {
 }
 
 .image1 {
-    background: url(/images/bleach.jpg);
+    background: url(../images/bleach.jpg);
 
     background-repeat: no-repeat;
     background-position: top center;
@@ -217,7 +217,7 @@ main {
 }
 
 .image2 {
-    background: url(/images/nevermind.jpg);
+    background: url(../images/nevermind.jpg);
 
     background-repeat: no-repeat;
     background-position: 10% center;
@@ -225,7 +225,7 @@ main {
 }
 
 .image3 {
-    background: url(/images/in_utero.jpg);
+    background: url(../images/in_utero.jpg);
 
     background-repeat: no-repeat;
     background-position: top center;
@@ -265,7 +265,7 @@ main {
 .fourth-section__picture {
     width: 50%;
     /* min-height:  100vh; */
-    background: url(/images/4-section.png);
+    background: url(../images/4-section.png);
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
@@ -373,7 +373,7 @@ main {
     width: 45%;
     height: 600px;
     /* border-radius: 20%; */
-    background: url(/images/nevermind.jpg);
+    background: url(../images/nevermind.jpg);
     background-repeat: no-repeat;
     background-position: center;
     background-size: contain;
@@ -383,7 +383,7 @@ main {
     width: 45%;
     height: 600px;
     /* border-radius: 20%; */
-    background: url(/images/bleach.jpg);
+    background: url(../images/bleach.jpg);
     background-repeat: no-repeat;
     background-position: center;
     background-size: contain;
@@ -393,7 +393,7 @@ main {
     width: 45%;
     height: 600px;
     /* border-radius: 20%; */
-    background: url(/images/in_utero.jpg);
+    background: url(../images/in_utero.jpg);
     background-repeat: no-repeat;
     background-position: center;
     background-size: contain;
@@ -489,19 +489,19 @@ main {
 }
 
 .image_1 {
-    background-image: url(/images/merch/t-shirt.png);
+    background-image: url(../images/merch/t-shirt.png);
 }
 
 .image_2 {
-    background-image: url(/images/merch/sweatshirt.png);
+    background-image: url(../images/merch/sweatshirt.png);
 }
 
 .image_3 {
-    background-image: url(/images/merch/long-sleeve.png);
+    background-image: url(../images/merch/long-sleeve.png);
 }
 
 .image_4 {
-    background-image: url(/images/merch/t-shirt-2.png);
+    background-image: url(../images/merch/t-shirt-2.png);
 }
 
 
@@ -549,7 +549,7 @@ main {
     justify-content: center;
     align-items: center;
     /* padding: 150px 20px; */
-    background-image: url(/images/guitars/background.jpg);
+    background-image: url(../images/guitars/background.jpg);
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -610,15 +610,15 @@ main {
 }
 
 .image-guitar-1 {
-    background-image: url(/images/guitars/mustang.jpg);
+    background-image: url(../images/guitars/mustang.jpg);
 }
 
 .image-guitar-2 {
-    background-image: url(/images/guitars/fender.jpg);
+    background-image: url(../images/guitars/fender.jpg);
 }
 
 .image-guitar-3 {
-    background-image: url(/images/guitars/martin.jpg);
+    background-image: url(../images/guitars/martin.jpg);
 }
 
 .guitar__text{
@@ -698,7 +698,7 @@ main {
     width: 45%;
     height: 600px;
     /* border-radius: 20%; */
-    background: url(/images//social/social.jpg);
+    background: url(../images//social/social.jpg);
     background-repeat: no-repeat;
     background-position: center;
     background-size: contain;
