@@ -1,0 +1,17 @@
+@font-face {
+    font-family: 'Underdog';
+    src: url('/fonts/Underdog-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+    /* чтобы текст отображался сразу, пока шрифт грузится */
+}
+
+/* @font-face {
+    font-family: 'Nunito';
+    src: url('../fonts/Nunito-Bold.woff2') format('woff2'),
+        url('../fonts/Nunito-Bold.otf') format('opentype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+} */

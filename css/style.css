@@ -1,0 +1,766 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --black: #100e0e;
+    --white: #ffffff;
+    --grey-light: #aaaaaa;
+    --red: #7f3232;
+    --grey: #333333;
+    --yellow: #7c6700;
+}
+
+body {
+    font-family: "Underdog", sans-serif;
+}
+
+.header {
+    width: 100%;
+    background-color: var(--black);
+    padding: 5px;
+    position: fixed;
+    z-index: 1;
+}
+
+.header__container {
+    max-width: 900px;
+    margin: 0 auto;
+
+}
+
+.header__logo-img {
+    display: inline-block;
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+
+}
+
+.header__nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+
+.header__list {
+    display: flex;
+    list-style: none;
+    gap: 50px;
+}
+
+.header__link {
+    text-decoration: none;
+    color: var(--white);
+    font-size: 16px;
+}
+
+.header__link:hover {
+    border-bottom: 3px solid var(--grey-light);
+    padding-bottom: 5px;
+    transition: 0.2s;
+    color: var(--grey-light);
+
+}
+
+
+/* --------------------------- */
+
+main {
+    padding-top: 89px;
+}
+
+
+
+/* --------------- */
+
+
+
+
+
+.first-section {
+    width: 100%;
+    min-height: 100vh;
+    background: url("/images/picture-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+
+.first-section__container {
+    max-width: 600px;
+    font-size: 24px;
+    color: var(--white);
+    text-align: center;
+    margin-left: 30%;
+
+
+}
+
+.first-section__container__h1::first-letter {
+    color: var(--yellow);
+}
+
+/* .first-section__container__p{
+    font-size: 10px;
+} */
+/* ---------------------------- */
+
+.second-section {
+    width: 100%;
+    /* min-height: 75vh; */
+    background-color: var(--red);
+
+}
+
+
+.second-section__container {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.second-section__container__card {
+    width: 50%;
+    padding: 20px;
+    overflow: hidden;
+    ;
+
+}
+
+.second-section__container__card-first {
+    background: url("/images/second-section.jfif");
+    background-size: cover;
+    background-position: 55% center;
+    background-repeat: no-repeat;
+}
+
+
+.second-section__container__card-second {
+    background-color: var(--white);
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+
+}
+
+.second-section__content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.second-section__title {
+    color: var(--grey-light);
+    text-align: center;
+}
+
+
+.second-section__text {
+    color: var(--black);
+}
+
+
+/* ----------------------------- */
+
+
+.third-section {
+    width: 100%;
+    min-height: 100vh;
+    background-color: var(--black);
+    padding: 80px 20px;
+}
+
+.third-section__container {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.third-section__card {
+    width: 30%;
+    /* min-height: 100vh; */
+    background-color: var(--black);
+    display: flex;
+    flex-direction: column;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding-top: 70px;
+}
+
+.third-section__image {
+    width: 100%;
+    /* height: 600px; */
+    aspect-ratio: 1 / 1;
+    background-color: aqua;
+}
+
+.image1 {
+    background: url(/images/bleach.jpg);
+
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-size: contain;
+}
+
+.image2 {
+    background: url(/images/nevermind.jpg);
+
+    background-repeat: no-repeat;
+    background-position: 10% center;
+    background-size: contain;
+}
+
+.image3 {
+    background: url(/images/in_utero.jpg);
+
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-size: contain;
+}
+
+.third-section__paragraf {
+    padding-top: 50px;
+    text-align: center;
+    color: var(--yellow);
+    font-size: 20px;
+}
+
+/* ----------------------------------- */
+
+
+.fourth-section__container {
+    width: 100%;
+    min-height: 100vh;
+    background-color: var(--white);
+    display: flex;
+    align-items: stretch;
+
+}
+
+
+.fourth-section__text {
+    width: 50%;
+    /* min-height: 100vh; */
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding: 40px;
+    gap: 40px;
+}
+
+.fourth-section__picture {
+    width: 50%;
+    /* min-height:  100vh; */
+    background: url(/images/4-section.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.fourth-section__h1 {
+    text-align: center;
+    padding-bottom: 110px;
+}
+
+
+/* -------------------- */
+
+.footer {
+    padding: 60px 20px;
+    background-color: var(--grey);
+
+}
+
+.footer__container {
+    width: 100%;
+    /* height: 30vh; */
+
+}
+
+.footer__nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    padding: 10px 20px;
+}
+
+.footer__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    list-style: none;
+
+
+}
+
+.footer__link {
+    color: var(--white);
+    text-decoration: none;
+    padding-bottom: 10px;
+}
+
+.footer__link:hover, .footer__text:hover {
+
+    color: var(--grey-light);
+
+}
+
+.footer__text {
+    color: var(--white);
+    padding-bottom: 10px;
+
+}
+
+.footer__h2::first-letter {
+    color: var(--yellow);
+}
+
+
+
+
+
+/* --------------ДИСКОГРАФИЯ 2 СТРАНИЦА------------------ */
+
+
+.albums {
+    width: 100%;
+    padding: 60px 10px;
+    background-color: var(--white);
+}
+
+.albums__container {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.albums__text {
+    width: 45%;
+}
+
+.albums__h2 {
+    font-size: 48px;
+    color: var(--black);
+}
+
+.albums__disc {
+    color: var(--black);
+}
+
+.albums__h2::first-letter {
+    color: var(--yellow);
+}
+
+.albums__image-1 {
+    width: 45%;
+    height: 600px;
+    /* border-radius: 20%; */
+    background: url(/images/nevermind.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+.albums__image-2 {
+    width: 45%;
+    height: 600px;
+    /* border-radius: 20%; */
+    background: url(/images/bleach.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+.albums__image-3 {
+    width: 45%;
+    height: 600px;
+    /* border-radius: 20%; */
+    background: url(/images/in_utero.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+.albums__container_reverse {
+    flex-direction: row-reverse;
+}
+
+
+.albums-2 {
+    width: 100%;
+    padding: 60px 10px;
+    background-color: var(--black);
+}
+
+.albums-2 .albums__h2 {
+    color: var(--white);
+}
+
+.albums-2 .albums__disc {
+    color: var(--yellow);
+}
+
+/* ----------МЕРЧ Страница 3 ------------------- */
+
+.merch {
+    width: 100%;
+    padding: 120px 10px;
+    background-color: var(--black);
+}
+
+.merch__container {
+
+    color: var(--white);
+    text-align: center;
+}
+
+.merch__h2 {
+    font-size: 48px;
+}
+
+.merch__h2::first-letter {
+    color: var(--red);
+}
+
+.merch__disc {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+.merch__disc p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+
+
+/* ---------2 блок на странице---------- */
+
+
+.merch-content {
+    width: 100%;
+    padding: 150px 20px;
+    background-color: var(--white);
+}
+
+.merch-content__container {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 100px;
+}
+
+.merch-content__product {
+    width: 20%;
+
+}
+
+.merch-content__disc {
+    padding-top: 20px;
+}
+
+.merch-content__image {
+    width: 100%;
+    height: 300px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.image_1 {
+    background-image: url(/images/merch/t-shirt.png);
+}
+
+.image_2 {
+    background-image: url(/images/merch/sweatshirt.png);
+}
+
+.image_3 {
+    background-image: url(/images/merch/long-sleeve.png);
+}
+
+.image_4 {
+    background-image: url(/images/merch/t-shirt-2.png);
+}
+
+
+/* -----------3 блок на странице----------- */
+
+
+.merch-reasons {
+    width: 100%;
+    padding: 100px 20px;
+    background-color: var(--black);
+}
+
+.merch-reasons__container {
+    max-width: 1300px;
+    margin: 0 auto;
+
+    color: var(--white);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.merch-reasons__h2 {
+    padding-bottom: 20px;
+}
+
+.merch-reasons__cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 40px 30px;
+    font-size: 20px;
+}
+
+
+/* -------страница с гитарами--------- */
+
+
+
+.desc {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* padding: 150px 20px; */
+    background-image: url(/images/guitars/background.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+.desc__container {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    color: var(--white);
+    padding: 0px 140px;
+}
+
+.disc__title {
+    font-size: 48px;
+}
+
+.desc__paragraf {
+    font-size: 20px;
+    padding-top: 20px;
+}
+
+/* -----------секция с гитарамми----------- */
+
+.guitars {
+    width: 100%;
+    padding: 150px 20px;
+    background-color: var(--white);
+}
+
+.guitars__container {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+
+.guitars__product {
+    width: 30%;
+
+}
+
+.guitars__disc {
+    padding-top: 20px;
+}
+
+.guitars__image {
+    width: 100%;
+    
+    aspect-ratio: 1 / 1;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.image-guitar-1 {
+    background-image: url(/images/guitars/mustang.jpg);
+}
+
+.image-guitar-2 {
+    background-image: url(/images/guitars/fender.jpg);
+}
+
+.image-guitar-3 {
+    background-image: url(/images/guitars/martin.jpg);
+}
+
+.guitar__text{
+    padding-top: 10px;
+}
+
+
+/* ------------5 страница---------------------*/
+
+
+
+.social {
+    width: 100%;
+    padding: 120px 10px;
+    background-color: var(--black);
+}
+
+.social__container {
+
+    color: var(--white);
+    text-align: center;
+}
+
+.social__h2 {
+    font-size: 48px;
+}
+
+.social__h2::first-letter {
+    color: var(--yellow);
+}
+
+.social__disc {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+.social__disc p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* ------------2 секция-------------------- */
+.media {
+    width: 100%;
+    padding: 60px 10px;
+    background-color: var(--white);
+}
+
+.media__container {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.media__text {
+    width: 45%;
+}
+
+.media__h2 {
+    font-size: 48px;
+    color: var(--black);
+}
+
+.media__disc {
+    color: var(--black);
+}
+
+.media__h2::first-letter {
+    color: var(--red);
+}
+
+.media__image-1 {
+    width: 45%;
+    height: 600px;
+    /* border-radius: 20%; */
+    background: url(/images//social/social.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+@media(max-width:1024px){
+    main{
+        padding-top: 83px;
+    }
+    .header__nav{
+        flex-direction: column;
+    }
+    .header__list{
+        gap: 15px;
+    }
+    .header__logo-img{
+        width: 50px;
+        height: 50px;
+    }
+    .first-section___container{
+        margin-left: 0 ;
+        padding: 0px 20px;
+        font-size: 40px;
+    }
+    .second-section__container{
+        flex-direction: column;
+    }
+    .second-section__container__card{
+        width: 100%;
+        min-height: 50vh;
+    }
+
+    .third-section__paragraf{
+        font-size: 16px;
+    }
+    .fourth-section__container{
+        flex-direction: column-reverse;
+    }
+    .fourth-section__picture{
+        width: 100%;
+        min-height: 100vh;
+    }
+    .fourth-section__text{
+        width: 100%;
+    }
+
+
+
+
+
+    .albums__text{
+        font-size: 14px;
+    }
+
+    .guitars__container{
+        flex-direction: column;
+    }
+    .guitars__product{
+        width: 100%;
+    }
+
+    .merch-reasons__cards{
+        font-size: 14px;
+    }
+}
